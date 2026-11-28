@@ -1,18 +1,18 @@
 {
   "fonte": "Yahoo Finance",
   "status": "ok",
-  "ultima_atualizacao": "2026-11-27T23:54:08.254221+00:00",
+  "ultima_atualizacao": "2026-11-28T17:50:50.919839+00:00",
   "dados": {
     "brent": {
       "ticker": "BZ=F",
       "nome": "Brent",
       "mercado": "ICE",
       "unidade": "USD/bbl",
-      "cotacao": 90.83999633789062,
+      "cotacao": 95.44000244140625,
       "cotacao_anterior": 94.61000061035156,
-      "variacao_pct": -3.984784111763815,
-      "variacao_7d": -2.469404194577904,
-      "variacao_30d": -14.237162095680619,
+      "variacao_pct": 0.8772876288977367,
+      "variacao_7d": 2.469404194577904,
+      "variacao_30d": -9.894255956106779,
       "data_ref": "2026-11-27",
       "serie_90d": [
         {
@@ -269,7 +269,7 @@
         },
         {
           "data": "2026-11-27",
-          "valor": 90.83999633789062
+          "valor": 95.44000244140625
         }
       ]
     },
@@ -818,11 +818,11 @@
       "nome": "Milho",
       "mercado": "CBOT",
       "unidade": "cent/bu",
-      "cotacao": 463.0,
+      "cotacao": 446.75,
       "cotacao_anterior": 439.75,
-      "variacao_pct": 5.287094940306993,
-      "variacao_7d": 3.6373810856183546,
-      "variacao_30d": -3.1380753138075312,
+      "variacao_pct": 1.5918135304150087,
+      "variacao_7d": 0.0,
+      "variacao_30d": -6.53765690376569,
       "data_ref": "2026-11-27",
       "serie_90d": [
         {
@@ -1079,7 +1079,7 @@
         },
         {
           "data": "2026-11-27",
-          "valor": 463.0
+          "valor": 446.75
         }
       ]
     },
@@ -1088,11 +1088,11 @@
       "nome": "Trigo",
       "mercado": "CBOT",
       "unidade": "cent/bu",
-      "cotacao": 591.0,
+      "cotacao": 566.5,
       "cotacao_anterior": 565.5,
-      "variacao_pct": 4.509283819628647,
-      "variacao_7d": -0.7139857202855944,
-      "variacao_30d": -11.791044776119403,
+      "variacao_pct": 0.17683465959328026,
+      "variacao_7d": -4.829903401931961,
+      "variacao_30d": -15.447761194029852,
       "data_ref": "2026-11-27",
       "serie_90d": [
         {
@@ -1349,7 +1349,7 @@
         },
         {
           "data": "2026-11-27",
-          "valor": 591.0
+          "valor": 566.5
         }
       ]
     },
@@ -1358,11 +1358,11 @@
       "nome": "Óleo de Soja",
       "mercado": "CBOT",
       "unidade": "cent/lb",
-      "cotacao": 59.290000915527344,
+      "cotacao": 58.86000061035156,
       "cotacao_anterior": 58.08000183105469,
-      "variacao_pct": 2.083331691332152,
-      "variacao_7d": -4.5710608462316005,
-      "variacao_30d": -11.705138394259604,
+      "variacao_pct": 1.3429730625108538,
+      "variacao_7d": -5.263158541038265,
+      "variacao_30d": -12.345496242963545,
       "data_ref": "2026-11-27",
       "serie_90d": [
         {
@@ -1619,7 +1619,7 @@
         },
         {
           "data": "2026-11-27",
-          "valor": 59.290000915527344
+          "valor": 58.86000061035156
         }
       ]
     },
@@ -1628,11 +1628,11 @@
       "nome": "Farelo de Soja",
       "mercado": "CBOT",
       "unidade": "USD/ton",
-      "cotacao": 362.29998779296875,
+      "cotacao": 366.29998779296875,
       "cotacao_anterior": 361.6000061035156,
-      "variacao_pct": 0.1935790037715709,
-      "variacao_7d": 8.084717959138858,
-      "variacao_30d": 0.6948304849411269,
+      "variacao_pct": 1.299773675365386,
+      "variacao_7d": 9.278035338115998,
+      "variacao_30d": 1.8065592608469299,
       "data_ref": "2026-11-27",
       "serie_90d": [
         {
@@ -1889,7 +1889,7 @@
         },
         {
           "data": "2026-11-27",
-          "valor": 362.29998779296875
+          "valor": 366.29998779296875
         }
       ]
     },
