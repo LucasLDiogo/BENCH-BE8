@@ -1,7 +1,7 @@
 {
   "fonte": "CONAB",
   "status": "indisponivel",
-  "ultima_atualizacao": "2026-11-30T23:02:10.372512+00:00",
+  "ultima_atualizacao": "2026-12-01T06:29:25.854118+00:00",
   "dados": {},
   "erro": "Página CONAB indisponível e CSV local ausente. Baixe manualmente o CSV em https://www.conab.gov.br/info-agro/safras/serie-historica-das-safras e salve como conab_graos_raw.csv dentro de /data."
 }
