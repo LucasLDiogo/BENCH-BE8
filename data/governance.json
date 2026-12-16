@@ -1,7 +1,7 @@
 {
   "fonte": "Manifesto consolidado Be8",
   "status": "fallback",
-  "ultima_atualizacao": "2026-12-16T07:37:58.091124+00:00",
+  "ultima_atualizacao": "2026-12-16T19:43:08.836863+00:00",
   "fontes": [
     {
       "arquivo": "cambio.json",
@@ -12,7 +12,7 @@
       "endpoint": "olinda.bcb.gov.br/odata/CotacaoMoeda",
       "status": "erro",
       "linhas": 0,
-      "ultima_verificacao": "2026-12-16T07:37:20.808608+00:00"
+      "ultima_verificacao": "2026-12-16T19:42:28.795949+00:00"
     },
     {
       "arquivo": "commodities.json",
@@ -23,7 +23,7 @@
       "endpoint": "query1.finance.yahoo.com",
       "status": "ok",
       "linhas": 8,
-      "ultima_verificacao": "2026-12-16T07:37:21.730451+00:00"
+      "ultima_verificacao": "2026-12-16T19:42:29.324575+00:00"
     },
     {
       "arquivo": "conab_graos.json",
@@ -32,9 +32,9 @@
       "atualizacao": "Mensal",
       "custo": "Gratuita",
       "endpoint": "conab.gov.br/info-agro/safras",
-      "status": "indisponivel",
+      "status": "pendente",
       "linhas": 0,
-      "ultima_verificacao": "2026-12-16T07:37:49.635520+00:00"
+      "ultima_verificacao": "2026-12-16T19:42:53.776926+00:00"
     },
     {
       "arquivo": "anp_combustiveis.json",
@@ -45,7 +45,7 @@
       "endpoint": "gov.br/anp · SLP",
       "status": "erro",
       "linhas": 0,
-      "ultima_verificacao": "2026-12-16T07:37:30.010149+00:00"
+      "ultima_verificacao": "2026-12-16T19:42:39.653994+00:00"
     },
     {
       "arquivo": "anp_b100.json",
@@ -56,7 +56,7 @@
       "endpoint": "gov.br/anp · biodiesel",
       "status": "indisponivel",
       "linhas": 0,
-      "ultima_verificacao": "2026-12-16T07:37:37.564685+00:00"
+      "ultima_verificacao": "2026-12-16T19:42:47.748240+00:00"
     },
     {
       "arquivo": "anp_vendas.json",
@@ -67,7 +67,7 @@
       "endpoint": "gov.br/anp · vendas-derivados",
       "status": "indisponivel",
       "linhas": 0,
-      "ultima_verificacao": "2026-12-16T07:37:41.365888+00:00"
+      "ultima_verificacao": "2026-12-16T19:42:51.543899+00:00"
     },
     {
       "arquivo": "comex.json",
@@ -78,7 +78,7 @@
       "endpoint": "api-comexstat.mdic.gov.br",
       "status": "ok",
       "linhas": 7,
-      "ultima_verificacao": "2026-12-16T07:37:54.193483+00:00"
+      "ultima_verificacao": "2026-12-16T19:43:06.069624+00:00"
     },
     {
       "arquivo": "noticias.json",
@@ -89,7 +89,7 @@
       "endpoint": "noticiasagricolas.com.br/rss",
       "status": "erro",
       "linhas": 0,
-      "ultima_verificacao": "2026-12-16T07:37:58.087500+00:00"
+      "ultima_verificacao": "2026-12-16T19:43:08.833692+00:00"
     },
     {
       "arquivo": "be8_profile.json",
@@ -100,7 +100,7 @@
       "endpoint": "/scripts/gerar_be8_profile.py",
       "status": "ok",
       "linhas": 20,
-      "ultima_verificacao": "2026-12-16T07:37:58.088666+00:00"
+      "ultima_verificacao": "2026-12-16T19:43:08.834786+00:00"
     },
     {
       "arquivo": "usda_benchmarks.json",
@@ -111,7 +111,7 @@
       "endpoint": "apps.fas.usda.gov/PSDOnlineApi",
       "status": "indisponivel",
       "linhas": 0,
-      "ultima_verificacao": "2026-12-16T07:37:54.512127+00:00"
+      "ultima_verificacao": "2026-12-16T19:43:06.358681+00:00"
     },
     {
       "fonte": "FRED",
@@ -141,7 +141,7 @@
       "endpoint": "br.investing.com",
       "status": "indisponivel",
       "linhas": null,
-      "ultima_verificacao": "2026-12-16T07:37:58.090201+00:00"
+      "ultima_verificacao": "2026-12-16T19:43:08.836110+00:00"
     },
     {
       "fonte": "CEPEA/ESALQ",
