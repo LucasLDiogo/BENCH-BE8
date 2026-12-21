@@ -1,18 +1,18 @@
 {
   "fonte": "Yahoo Finance",
   "status": "ok",
-  "ultima_atualizacao": "2026-12-21T19:35:07.573797+00:00",
+  "ultima_atualizacao": "2026-12-21T22:50:42.983843+00:00",
   "dados": {
     "brent": {
       "ticker": "BZ=F",
       "nome": "Brent",
       "mercado": "ICE",
       "unidade": "USD/bbl",
-      "cotacao": 88.31999969482422,
+      "cotacao": 88.7300033569336,
       "cotacao_anterior": 90.0199966430664,
-      "variacao_pct": -1.8884659093942835,
-      "variacao_7d": -2.062542253334645,
-      "variacao_30d": -10.170870658095032,
+      "variacao_pct": -1.4330074808241746,
+      "variacao_7d": -1.6078919309550794,
+      "variacao_30d": -9.753861236429055,
       "data_ref": "2026-12-21",
       "serie_90d": [
         {
@@ -273,7 +273,7 @@
         },
         {
           "data": "2026-12-21",
-          "valor": 88.31999969482422
+          "valor": 88.7300033569336
         }
       ]
     },
@@ -282,11 +282,11 @@
       "nome": "WTI",
       "mercado": "NYMEX",
       "unidade": "USD/bbl",
-      "cotacao": 81.44000244140625,
+      "cotacao": 81.80999755859375,
       "cotacao_anterior": 81.25,
-      "variacao_pct": 0.23384915865384617,
-      "variacao_7d": -0.5738019774018667,
-      "variacao_30d": -10.337993174451315,
+      "variacao_pct": 0.6892277644230769,
+      "variacao_7d": -0.12209266151197436,
+      "variacao_30d": -9.930644160107246,
       "data_ref": "2026-12-21",
       "serie_90d": [
         {
@@ -547,7 +547,7 @@
         },
         {
           "data": "2026-12-21",
-          "valor": 81.44000244140625
+          "valor": 81.80999755859375
         }
       ]
     },
@@ -1926,11 +1926,11 @@
       "nome": "Gás Natural",
       "mercado": "NYMEX",
       "unidade": "USD/MMBtu",
-      "cotacao": 3.5,
+      "cotacao": 3.4839999675750732,
       "cotacao_anterior": 3.571000099182129,
-      "variacao_pct": -1.9882413108414685,
-      "variacao_7d": -11.927528430845772,
-      "variacao_30d": 16.744499970297085,
+      "variacao_pct": -2.4362959728559357,
+      "variacao_7d": -12.330146259660033,
+      "variacao_30d": 16.210809746023767,
       "data_ref": "2026-12-21",
       "serie_90d": [
         {
@@ -2191,7 +2191,7 @@
         },
         {
           "data": "2026-12-21",
-          "valor": 3.5
+          "valor": 3.4839999675750732
         }
       ]
     }
