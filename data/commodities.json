@@ -1,19 +1,19 @@
 {
   "fonte": "Yahoo Finance",
   "status": "ok",
-  "ultima_atualizacao": "2026-12-20T19:47:15.499746+00:00",
+  "ultima_atualizacao": "2026-12-21T19:35:07.573797+00:00",
   "dados": {
     "brent": {
       "ticker": "BZ=F",
       "nome": "Brent",
       "mercado": "ICE",
       "unidade": "USD/bbl",
-      "cotacao": 87.80000305175781,
-      "cotacao_anterior": 89.66000366210938,
-      "variacao_pct": -2.0745042765792405,
-      "variacao_7d": -2.1181649510876692,
-      "variacao_30d": -10.672497472845558,
-      "data_ref": "2026-12-18",
+      "cotacao": 88.31999969482422,
+      "cotacao_anterior": 90.0199966430664,
+      "variacao_pct": -1.8884659093942835,
+      "variacao_7d": -2.062542253334645,
+      "variacao_30d": -10.170870658095032,
+      "data_ref": "2026-12-21",
       "serie_90d": [
         {
           "data": "2026-09-21",
@@ -269,7 +269,11 @@
         },
         {
           "data": "2026-12-18",
-          "valor": 87.80000305175781
+          "valor": 90.0199966430664
+        },
+        {
+          "data": "2026-12-21",
+          "valor": 88.31999969482422
         }
       ]
     },
@@ -278,12 +282,12 @@
       "nome": "WTI",
       "mercado": "NYMEX",
       "unidade": "USD/bbl",
-      "cotacao": 80.69000244140625,
-      "cotacao_anterior": 81.51000213623047,
-      "variacao_pct": -1.0060111315587075,
-      "variacao_7d": -1.6095593957326186,
-      "variacao_30d": -10.85947256540592,
-      "data_ref": "2026-12-18",
+      "cotacao": 81.44000244140625,
+      "cotacao_anterior": 81.25,
+      "variacao_pct": 0.23384915865384617,
+      "variacao_7d": -0.5738019774018667,
+      "variacao_30d": -10.337993174451315,
+      "data_ref": "2026-12-21",
       "serie_90d": [
         {
           "data": "2026-09-21",
@@ -539,7 +543,11 @@
         },
         {
           "data": "2026-12-18",
-          "valor": 80.69000244140625
+          "valor": 81.25
+        },
+        {
+          "data": "2026-12-21",
+          "valor": 81.44000244140625
         }
       ]
     },
@@ -548,12 +556,12 @@
       "nome": "Soja",
       "mercado": "CBOT",
       "unidade": "cent/bu",
-      "cotacao": 1269.0,
-      "cotacao_anterior": 1259.5,
-      "variacao_pct": 0.7542675664946408,
-      "variacao_7d": -0.03938558487593541,
-      "variacao_30d": 7.451312447078746,
-      "data_ref": "2026-12-18",
+      "cotacao": 1292.75,
+      "cotacao_anterior": 1271.25,
+      "variacao_pct": 1.6912487708947888,
+      "variacao_7d": 1.6312893081761006,
+      "variacao_30d": 8.725820016820858,
+      "data_ref": "2026-12-21",
       "serie_90d": [
         {
           "data": "2026-09-21",
@@ -809,7 +817,11 @@
         },
         {
           "data": "2026-12-18",
-          "valor": 1269.0
+          "valor": 1271.25
+        },
+        {
+          "data": "2026-12-21",
+          "valor": 1292.75
         }
       ]
     },
@@ -818,12 +830,12 @@
       "nome": "Milho",
       "mercado": "CBOT",
       "unidade": "cent/bu",
-      "cotacao": 441.25,
-      "cotacao_anterior": 441.5,
-      "variacao_pct": -0.05662514156285391,
-      "variacao_7d": 0.4553215708594195,
-      "variacao_30d": 0.2840909090909091,
-      "data_ref": "2026-12-18",
+      "cotacao": 448.25,
+      "cotacao_anterior": 441.25,
+      "variacao_pct": 1.5864022662889519,
+      "variacao_7d": 3.821656050955414,
+      "variacao_30d": 1.5288788221970555,
+      "data_ref": "2026-12-21",
       "serie_90d": [
         {
           "data": "2026-09-21",
@@ -1080,6 +1092,10 @@
         {
           "data": "2026-12-18",
           "valor": 441.25
+        },
+        {
+          "data": "2026-12-21",
+          "valor": 448.25
         }
       ]
     },
@@ -1088,12 +1104,12 @@
       "nome": "Trigo",
       "mercado": "CBOT",
       "unidade": "cent/bu",
-      "cotacao": 550.5,
-      "cotacao_anterior": 552.5,
-      "variacao_pct": -0.36199095022624433,
-      "variacao_7d": 2.0389249304911954,
-      "variacao_30d": -8.1351689612015,
-      "data_ref": "2026-12-18",
+      "cotacao": 557.25,
+      "cotacao_anterior": 550.5,
+      "variacao_pct": 1.226158038147139,
+      "variacao_7d": 3.0036968576709797,
+      "variacao_30d": -5.750528541226216,
+      "data_ref": "2026-12-21",
       "serie_90d": [
         {
           "data": "2026-09-21",
@@ -1350,6 +1366,10 @@
         {
           "data": "2026-12-18",
           "valor": 550.5
+        },
+        {
+          "data": "2026-12-21",
+          "valor": 557.25
         }
       ]
     },
@@ -1358,12 +1378,12 @@
       "nome": "Óleo de Soja",
       "mercado": "CBOT",
       "unidade": "cent/lb",
-      "cotacao": 59.040000915527344,
-      "cotacao_anterior": 57.91999816894531,
-      "variacao_pct": 1.9337064606168062,
-      "variacao_7d": 2.42887151405892,
-      "variacao_30d": -5.141389261958453,
-      "data_ref": "2026-12-18",
+      "cotacao": 59.099998474121094,
+      "cotacao_anterior": 58.439998626708984,
+      "variacao_pct": 1.129363215129283,
+      "variacao_7d": 1.6337006419843405,
+      "variacao_30d": -5.075489772891937,
+      "data_ref": "2026-12-21",
       "serie_90d": [
         {
           "data": "2026-09-21",
@@ -1619,7 +1639,11 @@
         },
         {
           "data": "2026-12-18",
-          "valor": 59.040000915527344
+          "valor": 58.439998626708984
+        },
+        {
+          "data": "2026-12-21",
+          "valor": 59.099998474121094
         }
       ]
     },
@@ -1628,12 +1652,12 @@
       "nome": "Farelo de Soja",
       "mercado": "CBOT",
       "unidade": "USD/ton",
-      "cotacao": 341.0,
-      "cotacao_anterior": 332.79998779296875,
-      "variacao_pct": 2.4639460660474506,
-      "variacao_7d": -3.481457180286249,
-      "variacao_30d": 7.503148448000338,
-      "data_ref": "2026-12-18",
+      "cotacao": 350.3999938964844,
+      "cotacao_anterior": 337.29998779296875,
+      "variacao_pct": 3.8837849325853733,
+      "variacao_7d": -0.22779563859333432,
+      "variacao_30d": 9.774429980039287,
+      "data_ref": "2026-12-21",
       "serie_90d": [
         {
           "data": "2026-09-21",
@@ -1889,7 +1913,11 @@
         },
         {
           "data": "2026-12-18",
-          "valor": 341.0
+          "valor": 337.29998779296875
+        },
+        {
+          "data": "2026-12-21",
+          "valor": 350.3999938964844
         }
       ]
     },
@@ -1898,12 +1926,12 @@
       "nome": "Gás Natural",
       "mercado": "NYMEX",
       "unidade": "USD/MMBtu",
-      "cotacao": 3.571000099182129,
-      "cotacao_anterior": 3.6070001125335693,
-      "variacao_pct": -0.9980596680978171,
-      "variacao_7d": -2.1107429464079086,
-      "variacao_30d": 21.174077598410566,
-      "data_ref": "2026-12-18",
+      "cotacao": 3.5,
+      "cotacao_anterior": 3.571000099182129,
+      "variacao_pct": -1.9882413108414685,
+      "variacao_7d": -11.927528430845772,
+      "variacao_30d": 16.744499970297085,
+      "data_ref": "2026-12-21",
       "serie_90d": [
         {
           "data": "2026-09-21",
@@ -2160,6 +2188,10 @@
         {
           "data": "2026-12-18",
           "valor": 3.571000099182129
+        },
+        {
+          "data": "2026-12-21",
+          "valor": 3.5
         }
       ]
     }
